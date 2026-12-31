@@ -308,7 +308,7 @@ public interface PartyHealthStatusConfig extends Config
 			section = textOverlay)
 	default int offSetStackVertical() { return 10; }
 
-	@Range(max=16, min=8)
+	@Range(max=24, min=8)
 	@ConfigItem(
 			position=7,
 			keyName="fontSize",
